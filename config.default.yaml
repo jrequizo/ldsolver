@@ -1,0 +1,43 @@
+frame_extraction:
+  fps: 8
+  max_frames: 120
+  min_blur_score: 60.0
+  min_difference_score: 3.0
+
+ui_mask:
+  green_hsv_low: [45, 80, 80]
+  green_hsv_high: [90, 255, 255]
+  white_hsv_low: [0, 0, 205]
+  white_hsv_high: [180, 60, 255]
+  cyan_hsv_low: [75, 60, 120]
+  cyan_hsv_high: [110, 255, 255]
+  dilation_size: 5
+  dilation_iterations: 2
+
+stitching:
+  enabled: true
+  max_features: 3000
+  ransac_threshold: 3.0
+  min_inliers: 20
+  max_reprojection_error: 12.0
+
+segmentation:
+  min_area: 40
+  max_area: 10000
+  min_solidity: 0.1
+  min_fill_ratio: 0.08
+  merge_center_distance_factor: 0.6
+
+direction:
+  angle_cluster_degrees: 20.0
+  min_direction_confidence: 0.08
+
+graph:
+  max_side_distance_factor: 0.5
+  median_spacing_factor: 2.0
+  max_edges_per_node: 5
+
+search:
+  beam_width: 40
+  max_steps: 120
+  loop_penalty: 5.0

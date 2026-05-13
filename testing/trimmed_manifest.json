@@ -1,0 +1,98 @@
+[
+  {
+    "src": "s1.mp4",
+    "dst": "testing\\trimmed\\s1_trim.mp4",
+    "src_frames": 600,
+    "src_dur": 10.0,
+    "trim_frames": 480,
+    "trim_dur": 8.0
+  },
+  {
+    "src": "s10.mp4",
+    "dst": "testing\\trimmed\\s10_trim.mp4",
+    "src_frames": 900,
+    "src_dur": 15.0,
+    "trim_frames": 780,
+    "trim_dur": 13.0
+  },
+  {
+    "src": "s11.mp4",
+    "dst": "testing\\trimmed\\s11_trim.mp4",
+    "src_frames": 1021,
+    "src_dur": 17.016666666666666,
+    "trim_frames": 901,
+    "trim_dur": 15.016666666666667
+  },
+  {
+    "src": "s12.mp4",
+    "dst": "testing\\trimmed\\s12_trim.mp4",
+    "src_frames": 1201,
+    "src_dur": 20.016666666666666,
+    "trim_frames": 1081,
+    "trim_dur": 18.016666666666666
+  },
+  {
+    "src": "s2.mp4",
+    "dst": "testing\\trimmed\\s2_trim.mp4",
+    "src_frames": 720,
+    "src_dur": 12.0,
+    "trim_frames": 600,
+    "trim_dur": 10.0
+  },
+  {
+    "src": "s3.mp4",
+    "dst": "testing\\trimmed\\s3_trim.mp4",
+    "src_frames": 720,
+    "src_dur": 12.0,
+    "trim_frames": 600,
+    "trim_dur": 10.0
+  },
+  {
+    "src": "s4.mp4",
+    "dst": "testing\\trimmed\\s4_trim.mp4",
+    "src_frames": 900,
+    "src_dur": 15.0,
+    "trim_frames": 780,
+    "trim_dur": 13.0
+  },
+  {
+    "src": "s5.mp4",
+    "dst": "testing\\trimmed\\s5_trim.mp4",
+    "src_frames": 600,
+    "src_dur": 10.0,
+    "trim_frames": 480,
+    "trim_dur": 8.0
+  },
+  {
+    "src": "s6.mp4",
+    "dst": "testing\\trimmed\\s6_trim.mp4",
+    "src_frames": 900,
+    "src_dur": 15.0,
+    "trim_frames": 780,
+    "trim_dur": 13.0
+  },
+  {
+    "src": "s7.mp4",
+    "dst": "testing\\trimmed\\s7_trim.mp4",
+    "src_frames": 600,
+    "src_dur": 10.0,
+    "trim_frames": 480,
+    "trim_dur": 8.0
+  },
+  {
+    "src": "s8.mp4",
+    "dst": "testing\\trimmed\\s8_trim.mp4",
+    "src_frames": 720,
+    "src_dur": 12.0,
+    "trim_frames": 600,
+    "trim_dur": 10.0
+  },
+  {
+    "src": "s9.mp4",
+    "dst": "testing\\trimmed\\s9_trim.mp4",
+    "src_frames": 720,
+    "src_dur": 12.0,
+    "trim_frames": 600,
+    "trim_dur": 10.0
+  }
+]
